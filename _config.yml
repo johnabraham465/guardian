@@ -1,0 +1,13 @@
+title: Guardian Infotech Solutions | 24/7 Live Camera Monitoring
+description: 24/7 live remote camera monitoring for retail stores, distributors, wholesalers and businesses across the USA. You just relax. We take responsibility.
+url: https://guardianinfotechsolutions.com
+baseurl: ""
+permalink: /blog/:year/:month/:title/
+markdown: kramdown
+excerpt_separator: "<!--more-->"
+plugins:
+  - jekyll-feed
+  - jekyll-sitemap
+exclude:
+  - README.md
+  - HOW-TO-POST.md

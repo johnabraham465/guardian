@@ -1,0 +1,25 @@
+---
+layout: default
+title: Blog
+description: Weekly security tips, loss-prevention ideas and news from the Guardian Infotech Solutions live camera monitoring team.
+---
+<main>
+  <section class="page-hero">
+    <div class="wrap">
+      <div class="eyebrow">Guardian Blog</div>
+      <h1>Field notes from the <span class="grad">watch floor</span></h1>
+      <p>Weekly security tips, loss-prevention ideas and updates from the team that watches your cameras 24/7.</p>
+    </div>
+  </section>
+  <section style="padding-top:60px">
+    <div class="wrap">
+      {% if site.posts.size > 0 %}
+      <div class="posts">
+        {% for post in site.posts %}{% include post-card.html post=post %}{% endfor %}
+      </div>
+      {% else %}
+      <p style="color:var(--muted)">New posts are coming soon.</p>
+      {% endif %}
+    </div>
+  </section>
+</main>

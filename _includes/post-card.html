@@ -1,0 +1,11 @@
+<a class="post-card reveal" href="{{ include.post.url }}">
+  <div class="post-thumb">
+    {% if include.post.image %}<img src="{{ include.post.image }}" alt="" loading="lazy">{% else %}<svg class="ph" viewBox="0 0 34 34" fill="none" aria-hidden="true"><path d="M17 1.5 3.5 6.6v9.2c0 8.3 5.8 14.1 13.5 16.7 7.7-2.6 13.5-8.4 13.5-16.7V6.6L17 1.5Z" stroke="#38e1ff" stroke-width="1.2"/><circle cx="17" cy="15.5" r="5" stroke="#ffb547" stroke-width="1.4"/></svg>{% endif %}
+  </div>
+  <div class="post-body">
+    <div class="post-meta">{{ include.post.date | date: "%b %-d, %Y" }}{% if include.post.category %} · {{ include.post.category }}{% endif %}</div>
+    <h3>{{ include.post.title }}</h3>
+    <p>{{ include.post.description | default: include.post.excerpt | strip_html | truncate: 140 }}</p>
+    <span class="more">Read article →</span>
+  </div>
+</a>

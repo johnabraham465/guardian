@@ -1,0 +1,9 @@
+# Instagram videos shown in the "Watch" section of the home page.
+# To add a video: open the reel or post on Instagram, tap "..." > "Copy link",
+# then paste it on a new line below, starting with "- ".
+# The newest video should go at the top. Up to 6 are shown.
+#
+# Example:
+# - https://www.instagram.com/reel/ABC123xyz/
+
+reels:

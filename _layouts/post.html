@@ -1,0 +1,25 @@
+---
+layout: default
+---
+<main>
+  <section class="page-hero" style="padding-bottom:50px">
+    <div class="wrap">
+      <a class="back" href="/blog/">← All posts</a>
+      <div class="post-meta" style="margin-top:12px">{{ page.date | date: "%B %-d, %Y" }}{% if page.category %} · {{ page.category }}{% endif %}</div>
+      <h1>{{ page.title }}</h1>
+      {% if page.description %}<p>{{ page.description }}</p>{% endif %}
+    </div>
+  </section>
+  <article class="article">
+    {% if page.image %}<img class="cover" src="{{ page.image }}" alt="{{ page.title }}">{% endif %}
+    {{ content }}
+    <div class="article-cta">
+      <h3>Want live guardians watching your store?</h3>
+      <p>Plans start at $329.99/month for up to 8 cameras, with 24/7 live operators.</p>
+      <a href="/#contact" class="btn btn-primary">Get a free quote →</a>
+    </div>
+  </article>
+</main>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BlogPosting","headline":{{ page.title | jsonify }},"datePublished":"{{ page.date | date_to_xmlschema }}","author":{"@type":"Organization","name":"Guardian Infotech Solutions"},"publisher":{"@type":"Organization","name":"Guardian Infotech Solutions"},"mainEntityOfPage":"{{ page.url | absolute_url }}"}
+</script>
