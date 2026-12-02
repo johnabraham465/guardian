@@ -3,6 +3,8 @@ layout: post
 title: "Recorded Cameras vs. Live Monitoring: Why Retailers Are Switching"
 description: "Cameras that only record tell you what you lost. Live monitoring helps stop the loss while it's happening. Here's the difference for store owners."
 category: Loss prevention
+image: /assets/img/blog/live-monitoring.jpg
+date: 2026-12-02 01:00:00 -0600
 ---
 
 Most store owners already have cameras. The question is what happens when something goes wrong at 2 a.m. on a Sunday. With recorded-only cameras, the answer is usually *nothing*, until someone opens the store, finds the damage, and starts scrubbing through hours of footage.

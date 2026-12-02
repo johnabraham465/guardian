@@ -279,3 +279,6 @@ footer{border-top:1px solid var(--line);padding:56px 0 34px;color:var(--muted);f
   .reveal{opacity:1;transform:none}
 }
 .article a.btn{color:#031018;text-decoration:none}
+.logo img{height:54px;width:auto;filter:drop-shadow(0 0 12px rgba(56,225,255,.25))}
+footer .logo img{height:52px}
+@media (max-width:600px){.logo img{height:38px}}
